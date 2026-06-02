@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sasidharan 👋
 
-<!--
-**Sasidharan33/Sasidharan33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Angular Developer with experience in building scalable web applications, admin dashboards, ecommerce platforms, and inventory management systems.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Angular
+* TypeScript
+* RxJS
+* Angular Material
+* HTML / CSS 
+* Git & GitHub
+
+## 💼 Projects
+
+* Ecommerce Platform
+* Inventory Management System
+* Admin Dashboard
+* Billing & Reporting Modules
+* SSR Applications
+
+## 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/sasidharan33/
